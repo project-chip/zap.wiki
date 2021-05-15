@@ -26,6 +26,7 @@ Current members of the steering committee, listed in alphabetic order:
 * Jerry Johns presents and discusses his vision for the complex data types and different structure of serializer/codec layers
 * Touch on earlier points, we need more structure.
 * Move forward with starting to use github for issue tracking and this wiki for keeping documentation.
+* Establish need to work together on the issues for needs of the "Matter" SDK.
 
 ## April 29, 2021
 * First meeting.
