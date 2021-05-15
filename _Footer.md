@@ -1,3 +1,3 @@
-All documentation on this wiki is to be considered Copyright by the respective authors. The opinions expressed are the opinions of each respective author, and not of their employers or any other organization. 
+All documentation on this wiki is to be considered Copyright by the respective authors. The opinions expressed are the opinions of each respective author, and not the opinions of the CSA alliance, their employers or any other organization. 
 
 There documents are fully public in nature and are intended as an ongoing documentation for the direction of zap project. They should NOT be used in any binding way as product documentation or commitment to certain features or effort. So it should be considered to be able to change or disappear at any point and should always be considered as "work in progress".
