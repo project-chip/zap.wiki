@@ -4,5 +4,5 @@ What this wiki is NOT, is the documentation for the zap product itself. Once a d
 
 Following sections are available here:
 
-[ZAP Steering Committee meeting notes](https://github.com/project-chip/zap/wiki/ZAP-Steering-Committee)
-[ZAP Architecture and design notes](https://github.com/project-chip/zap/wiki/ZAP-architecture-and-design-discussions)
+* [ZAP Steering Committee meeting notes](https://github.com/project-chip/zap/wiki/ZAP-Steering-Committee)
+* [ZAP Architecture and design notes](https://github.com/project-chip/zap/wiki/ZAP-architecture-and-design-discussions)
