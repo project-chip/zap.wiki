@@ -15,7 +15,7 @@ Current members of the steering committee, listed in alphabetic order:
 * Jordan Litwin
 * Lazar Kovacic
 * Song Guo
-* Timotej Ecimovic
+* [Timotej Ecimovic](https://github.com/tecimovic)
 * Trevor Holbrok
 * Vivien Nicolas
 * Yufeng Wang
